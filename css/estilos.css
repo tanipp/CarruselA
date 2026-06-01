@@ -1,0 +1,27 @@
+/* Selector { propiedad : valor; ...} */
+body{
+    background-color: #f5ecd2;
+}
+
+p,h4,h5{
+    color: #282828;
+}
+.barra_navegacion {
+    border: 2px solid #eeb1e9;
+    text-align: center;
+}
+
+.contenido  p,h5{
+    color: #620aa2;
+    font-style: italic;
+}
+
+.pie_pagina {
+    border: 2px solid #eeb1e9;
+    text-align: center;
+}
+
+.pie_pagina{
+    padding: 0;
+    margin: 0;
+}
